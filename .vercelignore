@@ -1,0 +1,5 @@
+ai-chats/
+test-results/
+browser-results/
+playwright-report/
+coverage/

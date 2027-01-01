@@ -2,3 +2,24 @@ node_modules/
 dist/
 coverage/
 .DS_Store
+
+test-results/
+playwright-report/
+browser-results/
+
+# Local credentials, hosting state and temporary files
+.env
+.env.*
+!.env.example
+.vercel/
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+*.log
+*.tmp
+*.tsbuildinfo
+.vite/
+.playwright/
+blob-report/
